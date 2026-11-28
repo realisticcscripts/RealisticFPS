@@ -1,6 +1,6 @@
 --============================================================
 --  GUNFIGHT ARENA | REALISTIC FPS
---  Mobile Optimized · Delta Supported · Draggable UI
+--  Mobile Optimized
 --============================================================
 local Players = game:GetService("Players")
 local Run     = game:GetService("RunService")
